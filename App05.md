@@ -57,27 +57,27 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 *The student must complete the following black box tests.  The actual product and id can be changed*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Add Product | id = 121,<br/> Name = "Playstation 5" | Product added | Has been added | |
-| 02 | Add Product | id = 122,<br/> Name = "Google Phone" | Product added | Has been added | |
-| 03 | Add Product | id = 123,<br/> Name = "Xbox Series X" | Product added | Has been added | |
-| 04 | Add Product | id = 124,<br/> Name = "Apple iPhone 12 Pro" | Product added | Has been added | |
-| 05 | Add Product | id = 125,<br/> Name = "Motorola G9 Plus" | Product added | Has been added | |
+| 01 | Add Product | id = 121,<br/> Name = "Playstation 5" | Product added | Has been added | Simply added the item without any casualties |
+| 02 | Add Product | id = 122,<br/> Name = "Google Phone" | Product added | Has been added | Simply added the item without any casualties |
+| 03 | Add Product | id = 123,<br/> Name = "Xbox Series X" | Product added | Has been added | Simply added the item without any casualties |
+| 04 | Add Product | id = 124,<br/> Name = "Apple iPhone 12 Pro" | Product added | Has been added | Simply added the item without any casualties |
+| 05 | Add Product | id = 125,<br/> Name = "Motorola G9 Plus" | Product added | Has been added | Simply added the item without any casualties |
 | 06 | Add Product<br/>(duplicate ID) | id = 113,<br/> name = "New Product" | Error Message | Error message popped up |  |
 | 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | The wrong error message came up | This is because there isn't an error message for when name hasn't been entered |
-| 08 | Remove Product | id = 113| Product removed |  | |
-| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
-| 10 | Print All Products | Print Chosen | 4 products listed |  | |
-| 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 |  | |
-| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message |  | |
-| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 |  | |   
-| 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 |  | |   
-| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |  | |   
-| 16 | Search Product | name = "Samsung" | 1 Product Listed |  | |
+| 08 | Remove Product | id = 113| Product removed | Item was removed | There was no problem removing the item |
+| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message | Error message came up | An error message came up when tried to remove product ID that doesn't exist |
+| 10 | Print All Products | Print Chosen | 4 products listed | Printed all products instead of 4 | There is no option to print specific amount of products |
+| 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 | Was delivered | Product ID 112 was delivered 8 times |
+| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message | Error message came up | Error message came up and original amount of stock wasn't changed |
+| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 | Was sold | The item was sold 2 times and the quantity decreased to 6 |   
+| 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 | Didn't sell | Error message said that item that is out of stock was attempted to sell |   
+| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message | Error message came up | Error message came up and the stock amount didn't change |   
+| 16 | Search Product | name = "Samsung" | 1 Product Listed | A product was listed | 1 Samsung product was listed |
 | 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
-[Tests 1 to 7.txt]()   
+[Tests 1 to 7.txt](https://github.com/galimir2/BlueJ-Apps/blob/master/app05-stock/Testing%201-7.txt)   
 [Tests 8 to 17.txt]()   
 
 ## Evaluation (10  Marks)
