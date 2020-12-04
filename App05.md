@@ -57,13 +57,13 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 *The student must complete the following black box tests.  The actual product and id can be changed*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added |  | |
-| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added |  | |
-| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added |  | |
-| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added |  | |
-| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added |  | |
-| 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message |  |  |
-| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message |  | |
+| 01 | Add Product | id = 121,<br/> Name = "Playstation 5" | Product added | Has been added | |
+| 02 | Add Product | id = 122,<br/> Name = "Google Phone" | Product added | Has been added | |
+| 03 | Add Product | id = 123,<br/> Name = "Xbox Series X" | Product added | Has been added | |
+| 04 | Add Product | id = 124,<br/> Name = "Apple iPhone 12 Pro" | Product added | Has been added | |
+| 05 | Add Product | id = 125,<br/> Name = "Motorola G9 Plus" | Product added | Has been added | |
+| 06 | Add Product<br/>(duplicate ID) | id = 113,<br/> name = "New Product" | Error Message | Error message popped up |  |
+| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | The wrong error message came up | This is because there isn't an error message for when name hasn't been entered |
 | 08 | Remove Product | id = 113| Product removed |  | |
 | 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
 | 10 | Print All Products | Print Chosen | 4 products listed |  | |
