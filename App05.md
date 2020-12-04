@@ -73,12 +73,12 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 | Didn't sell | Error message said that item that is out of stock was attempted to sell |   
 | 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message | Error message came up | Error message came up and the stock amount didn't change |   
 | 16 | Search Product | name = "Samsung" | 1 Product Listed | A product was listed | 1 Samsung product was listed |
-| 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
+| 17 | Low Stock | amount = 3 | 3 Products Listed | All products were listed | All products were listed because they have less than 3 quantities in stock |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
 [Tests 1 to 7.txt](https://github.com/galimir2/BlueJ-Apps/blob/master/app05-stock/Testing%201-7.txt)   
-[Tests 8 to 17.txt]()   
+[Tests 8 to 17.txt](https://github.com/galimir2/BlueJ-Apps/blob/master/app05-stock/8-17.txt)   
 
 ## Evaluation (10  Marks)
 * Stock manager provide access to the Stock ArrayList
