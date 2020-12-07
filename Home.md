@@ -8,3 +8,5 @@ I chose to do Cyber Security because I am interested in it. Why I am interested 
 3. [App03: Student Grades](https://github.com/galimir2/BlueJ-Apps/tree/master/app03-studentGrades)
 4. [App04: Stock Management](https://github.com/galimir2/BlueJ-Apps/tree/master/app04-products)
 ## Course Work Assessment Part B
+5. [App05: Product Stock Application - Code](https://github.com/galimir2/BlueJ-Apps/tree/master/app05-stock)
+6. [App05: Product Stock Application - Blackbox Testing, Testing evidence and UML diagram](https://github.com/galimir2/BlueJ-Apps/wiki/App05)
