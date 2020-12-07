@@ -81,4 +81,9 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 [Tests 8 to 17.txt](https://github.com/galimir2/BlueJ-Apps/blob/master/app05-stock/8-17.txt)   
 
 ## Evaluation (10  Marks)
-* Stock manager provide access to the Stock ArrayList
+**Improvements that could be made:**
+* An option to print only specific products needs to be added.
+* Error message for when name is not entered when adding new products can be added.
+* Add an error message for when trying to sell a bigger number of the item than the one in stock. For example trying to sell 10 when there is only 6 in stock.
+* Add code to show only the items in stock when printing all the items.
+* Add additional code that allows the user to add prices to the products and to also modify them.
