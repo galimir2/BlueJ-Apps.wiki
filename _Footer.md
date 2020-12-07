@@ -1,2 +1,0 @@
-5. [App05: Product Stock Application - Code](https://github.com/galimir2/BlueJ-Apps/tree/master/app05-stock)
-6. [App05: Product Stock Application - Blackbox Testing, Testing evidence and UML diagram](https://github.com/galimir2/BlueJ-Apps/wiki/App05)
