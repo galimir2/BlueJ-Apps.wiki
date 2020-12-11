@@ -82,8 +82,8 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 ## Evaluation (10  Marks)
 **Improvements that could be made:**
-* An option to print only specific products needs to be added.
-* Error message for when name is not entered when adding new products can be added.
-* Add an error message for when trying to sell a bigger number of the item than the one in stock. For example trying to sell 10 when there is only 6 in stock.
+* I can add a basket that shows all the items that the user would like to buy.
+* A method to store all the products in a database, so they don't have to add them again every time they run the program.
+* A method to print out the details of the product, so the user learns more about the product.
 * Add code to show only the items in stock when printing all the items.
-* Add additional code that allows the user to add prices to the products and to also modify them.
+* Add a method to display the prices of all the products that are in stock and if they are not don't display the price.
